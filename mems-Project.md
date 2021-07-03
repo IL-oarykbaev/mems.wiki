@@ -1,6 +1,6 @@
 # mems Project
 ==============
 
-* User stories
+* [User stories](https://github.com/OmurbekArykbaev/mems/wiki/User-Stories)
 * Storyboards
 
